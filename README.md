@@ -53,7 +53,7 @@ Graduando em Sistemas e Mídias Digitais (UFC), Técnico em Informática (IFCE) 
 - **[Sistema de Gerenciamento de Estoque — Instituto Robótica Sustentável](https://github.com/Equipe-Simplificando/sistema-de-estoque)** — Sistema web de controle de inventário desenvolvido na UFC, com back-end em Firebase Firestore e fluxo de geração e leitura de etiquetas via QR Code.  
   *Stack:* Firebase Firestore, JavaScript, QR Code.
 
-- **[Portfólio Profissional]((https://yuricardoso.vercel.app/)** — Vitrine interativa com projetos publicados, stack técnica e canal direto para propostas de trabalho ou projetos freelance.
+- **[Portfólio Profissional](https://yuricardoso.vercel.app/)** — Vitrine interativa com projetos publicados, stack técnica e canal direto para propostas de trabalho ou projetos freelance.
 
 ---
 
